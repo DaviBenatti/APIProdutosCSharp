@@ -3,6 +3,42 @@
   "WorkspaceRootPath": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\migrations\\20260512173421_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\migrations\\20260512173421_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\migrations\\produtocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\migrations\\produtocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\contexts\\produtocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\contexts\\produtocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,14 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|c:\\users\\fic\\desktop\\apiprodutos\\api-produtos\\api-produtos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D6268C5-FAD8-4285-92B1-3F1964CD4AC5}|API-Produtos\\API-Produtos.csproj|solutionrelative:api-produtos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,11 +58,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "API-Produtos\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwDgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:21:52.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "API-Produtos\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwDgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:15:26.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "API-Produtos\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:13:17.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260512173421_CriacaoInicial.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Migrations\\20260512173421_CriacaoInicial.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Migrations\\20260512173421_CriacaoInicial.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Migrations\\20260512173421_CriacaoInicial.cs",
+              "RelativeToolTip": "API-Produtos\\Migrations\\20260512173421_CriacaoInicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:00:07.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\.gitignore",
+              "RelativeDocumentMoniker": "API-Produtos\\.gitignore",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\.gitignore",
+              "RelativeToolTip": "API-Produtos\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-12T17:03:47.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Produto.cs",
               "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Domains\\Produto.cs",
               "RelativeDocumentMoniker": "API-Produtos\\Domains\\Produto.cs",
@@ -47,7 +140,46 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Program.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Program.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Program.cs",
+              "RelativeToolTip": "API-Produtos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:54:48.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "API-Produtos\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:32:55.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutoContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Migrations\\ProdutoContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "API-Produtos\\Migrations\\ProdutoContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Migrations\\ProdutoContextModelSnapshot.cs",
+              "RelativeToolTip": "API-Produtos\\Migrations\\ProdutoContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:00:10.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ProdutoContext.cs",
               "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Contexts\\ProdutoContext.cs",
               "RelativeDocumentMoniker": "API-Produtos\\Contexts\\ProdutoContext.cs",
@@ -60,7 +192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": ".env.example",
               "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\.env.example",
               "RelativeDocumentMoniker": "API-Produtos\\.env.example",
@@ -73,28 +205,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": ".env",
               "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\.env",
               "RelativeDocumentMoniker": "API-Produtos\\.env",
               "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\.env",
               "RelativeToolTip": "API-Produtos\\.env",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAB+AAAAAAAAAA==",
               "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJsSURBVDhPjZLNb4xRFMZ/5953TKefWkVUhaTVVCQqhLJDWEgkROwsJU1IaskC8RH/gJW1vaWtINFIlEhqgSI\u002Bog2qjbbGzLzvvedYvB0ZX4lnd26e\u002B9zfc3OEJV0cez54b6pyqxLpQ2P9\u002BA\u002B5wjKs9v16sXf49L09ZO7a5GTx/Nirs/ji/eZlSZ/GiBoENdTyS0Y\u002BRzM0BMwnx9O5112IiJubLawBuYLICo0RM1jelDDY1cyKpgQ1o\u002Bgdg13N9LQUMTNQkzhxd2v/6GjRAYhQM1UAUlX29C7nxsFNjAz1UM6UXWva83lLD2lU0NhmX2dudtSKve6XgksSAS/Clu5WSolj2\u002Bo2vAhOGjzgAf4a4ESYrwVKSY7e19HEYhpx0pCQf80/AoC5auDtQpXD/d2owfvFKr4RocH7h7wIXuDRp0WObVzFu4UqtaAU/ifAifDhW42HHxd5MD3P2PQ8dz985cnnbzz9Uv69BnLxwZsNajohIm0PpxeYrUSQfAecQFTDi\u002BSFAS8OYoo9vlOOldmhOoFz3kMMEFJcDPiYISEj0YDEDBczvAaIae6rE5y7P9nnvb/9amKi882Ll\u002B1RFTOjkHicCFlUEp\u002B/k2YBqVeoVcsxZkMuSZhR7MCL8fFnWq1A9TtaKTOyf5ijOzdzYt8ODm0d4MyRvbQQsWoZahWwvJS7vGtg4eru/pc\u002BKThEUGBlZwcD63roam\u002Bj1FSktbnEulXdDK5fS4iWb1q9AgBmsuPUpXHn/HaNgfaWEp2tLTgnRDUS50hDQNWY\u002BjKH8x7UylHD0M\u002Bo4ZMXRpDkupk6M0OXEBslgHMuJ1gK\u002BAGN2yIYQ90EwwAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-05-11T18:15:54.239Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Program.cs",
-              "RelativeDocumentMoniker": "API-Produtos\\Program.cs",
-              "ToolTip": "C:\\Users\\fic\\Desktop\\APIProdutos\\API-Produtos\\API-Produtos\\Program.cs",
-              "RelativeToolTip": "API-Produtos\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-11T17:54:48.91Z",
               "EditorCaption": ""
             }
           ]
